@@ -1,5 +1,5 @@
 Welcome to the badge-2024 wiki!
 
 How to use the badge:  
-1. TODO
+1. [Badge IO](https://github.com/Cisco-Offensive-Summit/badge-2024/wiki/Badge-Input-Output)
 2. 
