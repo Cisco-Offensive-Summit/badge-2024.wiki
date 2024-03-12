@@ -148,4 +148,4 @@ board.GPIO8
 object board.GPIO8 is of type Pin
 ```
 
-You can see a list friendly pin names [here](#)
+You can see a list friendly pin names [here](https://github.com/Cisco-Offensive-Summit/badge-2024/wiki/Pin-Names)
