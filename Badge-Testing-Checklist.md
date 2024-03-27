@@ -31,5 +31,5 @@ Power on the badge and view the following outputs
 
 ## Stage 5: Test cleared
 
-- Observe that the badge NeoPixels are light solid green
+- Observe that the badge NeoPixels are lit solid green
 - At this stage if no faults are observed the badge self test has succeeded.
