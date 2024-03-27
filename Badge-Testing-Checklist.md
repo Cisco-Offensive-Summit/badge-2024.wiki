@@ -8,7 +8,7 @@ Power on the badge and view the following outputs
 
 ## Stage 1: Single Color LED
 
-- Observe that the LED below the E-paper display blinks on and off 6 times
+- Observe that the LED below the E-paper display blinks on and off 7 times
 - Observe that the LED stays lit throughout the rest of the tests
 
 ## Stage 2: NeoPixels
