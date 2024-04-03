@@ -10,10 +10,10 @@ Full list of friendly name defines:
 | 5        | NEOPIXEL                |
 | 48       | NEOPIXEL_POWER_INVERTED |
 | 0        | BOOT                    |
-| 7        | BTN1                    |
-| 15       | BTN2                    |
-| 16       | BTN3                    |
-| 17       | BTN4                    |
+| 7        | BTN1  = S7              |
+| 15       | BTN2  = S6              |
+| 16       | BTN3  = S5              |
+| 17       | BTN4  = S4              |
 | 8        | TFT_RST                 |
 | 10       | TFT_CS                  |
 | 11       | TFT_MOSI                |
